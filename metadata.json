@@ -1,0 +1,7 @@
+{
+  "name": "portfolio",
+  "description": "A cutting-edge portfolio website featuring 3D animated elements, geometric layouts, and neon micro-glows using React, Tailwind CSS, and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
